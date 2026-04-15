@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+backend/migration/models/
+.DS_Store
